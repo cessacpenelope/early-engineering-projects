@@ -1,0 +1,8 @@
+taille = 6
+regles =
+	"a=a+[+a-ab][-ab*+a]"
+	"b=a[+ba]bb*+[-ba]"
+niveau = 4
+angle = 37.12
+axiome = "-b"
+

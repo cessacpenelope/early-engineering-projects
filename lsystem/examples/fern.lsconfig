@@ -1,0 +1,7 @@
+axiome = "--a"
+regles =
+	"a=gaa+[+a[+ca]-a+ga]-[-a-[ca]+a]"
+angle = 30
+taille = 10
+niveau = 4
+

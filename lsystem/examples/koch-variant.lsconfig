@@ -1,0 +1,7 @@
+axiome = "-a++a++a"
+regles =
+	"a=a-ga+c+ga-ac"
+angle = 60
+taille = 10
+niveau = 3
+
